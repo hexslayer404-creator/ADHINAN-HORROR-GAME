@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#2a090c"/>
+      <stop offset="65%" stop-color="#0d0a0e"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+    <radialGradient id="eye" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3b2f"/>
+      <stop offset="100%" stop-color="#7a0000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="40" fill="url(#bg)"/>
+  <circle cx="96" cy="116" r="24" fill="url(#eye)"/>
+  <circle cx="160" cy="116" r="24" fill="url(#eye)"/>
+  <circle cx="96" cy="116" r="6" fill="#ffdddd"/>
+  <circle cx="160" cy="116" r="6" fill="#ffdddd"/>
+  <text x="128" y="206" text-anchor="middle" font-family="serif" font-size="30" font-weight="bold" letter-spacing="6" fill="#d8cfc4">ADHINAN</text>
+</svg>
